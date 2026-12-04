@@ -1,0 +1,2 @@
+mod registrations_controller_test;
+mod sessions_controller_test;

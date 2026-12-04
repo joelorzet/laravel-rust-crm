@@ -1,0 +1,1 @@
+mod products_controller_test;
